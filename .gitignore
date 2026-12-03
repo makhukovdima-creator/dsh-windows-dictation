@@ -1,0 +1,8 @@
+﻿node_modules/
+*.log
+*.tmp
+.npmrc-temp
+.npmrc
+.npm-cache/
+.DS_Store
+Thumbs.db

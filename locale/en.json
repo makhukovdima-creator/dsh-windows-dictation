@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Windows Voice Input",
+    "description": "A mic button in the composer that starts Windows voice typing (Win+H), so dictation works in Russian without a local ASR model."
+  }
+}

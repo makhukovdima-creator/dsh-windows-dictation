@@ -1,0 +1,59 @@
+{
+  "name": "dsh-windows-dictation",
+  "version": "1.0.0",
+  "description": "Windows dictation and spoken replies for DeepSeek Harness: a mic button that starts voice typing (Win+H) and auto-sends, plus a speaker that reads the final answer aloud.",
+  "type": "module",
+  "license": "MIT",
+  "author": "makhukovdima-creator",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/makhukovdima-creator/dsh-windows-dictation.git"
+  },
+  "homepage": "https://github.com/makhukovdima-creator/dsh-windows-dictation#readme",
+  "bugs": {
+    "url": "https://github.com/makhukovdima-creator/dsh-windows-dictation/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek",
+    "deepseek-harness",
+    "voice",
+    "dictation",
+    "speech-to-text",
+    "text-to-speech",
+    "sapi",
+    "windows",
+    "win-h",
+    "cordis"
+  ],
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  }
+}
